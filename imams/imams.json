@@ -3,18 +3,21 @@
  "from": "2026-12-27",
  "to": "2027-01-02",
  "label": "الأحد 18 رجب ← السبت 24 رجب 1448 هـ",
- "updated": "الأحد 18 رجب",
+ "updated": "الخميس 22 رجب",
  "sources": [
   "https://t.me/moathemam/13896",
   "https://t.me/moathemam/13897",
   "https://x.com/PRAGOVSA/status/2136873175036129563",
   "https://shahdnow.sa/377260/",
-  "https://x.com/KNews2030_KSA/status/2136906010245693561"
+  "https://x.com/KNews2030_KSA/status/2136906010245693561",
+  "https://t.me/moathemam/13910",
+  "https://shahdnow.sa/377736/",
+  "https://www.al-madina.com/article/1019193/"
  ],
  "khutba": {
   "date": "الجمعة 23 رجب 1448 هـ",
-  "haram": "",
-  "nabawi": ""
+  "haram": "أ.د. ماهر المعيقلي",
+  "nabawi": "د. حسين آل الشيخ"
  },
  "days": [
   {
